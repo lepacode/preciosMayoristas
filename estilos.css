@@ -1,0 +1,149 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap');
+
+
+:root {
+    --font-poppins: 'Poppins', sans-serif;
+}
+
+body {
+    font-family: var(--font-poppins);
+    margin: 0;
+   
+    background-color: #ffffff;
+    color: #000;
+}
+
+h1 {
+    text-align: center;
+    font-size: 1rem;
+    font-weight: bold;
+    margin-bottom: 1em;
+    color: #000;
+}
+
+/* Título de categoría */
+.categoria-titulo {
+    width: clamp(100px, 100%, 800px);
+    margin: 0.4em auto 0.2em auto;
+    font-weight: 700;
+    font-size: 1.2em;
+    text-align: left;
+    color: #015688;
+}
+.categoria-titulo2{
+    margin-top: 5em;
+}
+/* Tabla real */
+.tabla {
+    width: clamp(100px, 95%, 800px);
+    margin: 0 auto 5em auto;
+    border-collapse: collapse;
+    border: 1px solid #000;
+    animation: aparecer 0.4s ease-out;
+}
+.tabla__categoria{
+    margin-top: 0;
+}
+
+/* Encabezados */
+.tabla th {
+    background-color: #cccccc;
+    border: 1px solid #000;
+    padding: 0.5em;
+    font-weight: bold;
+    font-size: 0.9rem;
+    text-align: center;
+    color: #000;
+}
+
+.tabla th.id {
+    width: 20px;
+}
+
+.precio {
+    width: 10px;
+    font-size: .8rem;
+    font-weight: 400;
+  
+}
+
+
+
+/* Celdas */
+.tabla td {
+    border: .3px solid #000;
+    padding: 0.5em;
+    font-size: 0.85rem;
+}
+
+/* Columna ID */
+
+
+/* Columna producto */
+.tabla td.producto {
+    line-height: 1.3;
+}
+
+.tabla td.producto .nombre {
+    font-weight: 600;
+    display: block;
+    margin-bottom: 0.2em;
+}
+
+.tabla td.producto .detalles {
+    font-size: 0.8rem;
+    color: #333;
+    font-style: italic;
+}
+
+/* Columna precio */
+.tabla td.precio {
+    text-align: center;
+    font-weight: bold;
+    width: 50px;
+    vertical-align: middle;
+}
+
+/* Filas alternadas */
+.tabla tbody tr:nth-child(even) {
+    background-color: #f8f8f8;
+}
+
+.tabla tbody tr:hover {
+    background-color: #e8e8e8;
+    transition: background-color 0.2s ease;
+}
+
+@keyframes aparecer {
+    from {
+        opacity: 0;
+        transform: translateY(10px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.titulo-container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-bottom: 1em;
+}
+
+.reload-btn {
+    margin-left: 1em;
+    padding: 0.5em 1em;
+    border: 1px solid #015688;
+    border-radius: 5px;
+    background-color: #015688;
+    color: white;
+    cursor: pointer;
+    font-size: 0.8rem;
+}
+
+.reload-btn:hover {
+    background-color: #003d6b;
+}
